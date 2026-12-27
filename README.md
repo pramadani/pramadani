@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I build tools that connect devices, chats, and documents. These four are live, and all of them run on one VPS with a single core.
+I am a management trainee at PT Pindad. In my own time I build tools that connect devices, chats, and documents. These four are live, and all of them run on one VPS with a single core.
 
 | Project | What it does | Built with |
 |---|---|---|
@@ -16,6 +16,8 @@ I build tools that connect devices, chats, and documents. These four are live, a
 
 ### Earlier work
 
+From my years at Brawijaya University:
+
 - [IoT Person Counter](https://github.com/pramadani/IoT_Person_Counter), made during an internship at BBPPMPV BOE Malang
 - [YOLOv8 with DeepSparse](https://github.com/pramadani/Yolov8_with_Deepsparse), an experiment with lighter detection models
 - [Microdot Note App](https://github.com/pramadani/Microdot_Note_App), a web app served by a Raspberry Pi Pico W
@@ -23,4 +25,4 @@ I build tools that connect devices, chats, and documents. These four are live, a
 
 ### Find me
 
-[pramadani.web.id](https://pramadani.web.id) · [LinkedIn](https://www.linkedin.com/in/pramadani)
+[pramadani.web.id](https://pramadani.web.id) · [LinkedIn](https://www.linkedin.com/in/pramadani) · [Instagram](https://www.instagram.com/luftwaffll)
