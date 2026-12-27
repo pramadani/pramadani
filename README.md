@@ -1,53 +1,26 @@
-![GitHub Banner](banner.jpg)
-
-### Welcome to My GitHub Profile!
-
-I'm **Ararya Pramadani Alief Rahman**, a dedicated student at **Brawijaya University**, diving deep into the world of **Network and Security**. I love exploring new technologies and am passionate about learning and implementing innovative solutions.
-
-- 🔭 **Current Focus**: Studying at Brawijaya University
-- 🌱 **Learning Journey**: Network and Security
-- 📫 **Let's Connect**: [LinkedIn](https://www.linkedin.com/in/pramadani)
-- ⚡ **Fun Fact**: I enjoy understanding new things and continuously expanding my knowledge.
-
----
-
-### 🔧 Technologies & Tools
-
-![Python](https://img.shields.io/badge/-Python-306998?style=for-the-badge&logo=python&logoColor=white)  
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)  
-![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)  
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)  
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)  
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)  
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)  
-![Java](https://img.shields.io/badge/-Java-E7352C?style=for-the-badge&logo=java&logoColor=white)  
-![Network](https://img.shields.io/badge/Network-0082FC?style=for-the-badge&logo=network&logoColor=white)  
-![IoT](https://img.shields.io/badge/-IoT-00A6A6?style=for-the-badge&logo=iot&logoColor=white)  
-![Network Security](https://img.shields.io/badge/-Network%20Security-4D5E6A?style=for-the-badge&logo=security&logoColor=white)  
-![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=for-the-badge&logo=machine-learning&logoColor=white)  
-
----
-
-### 🗂️ Featured Repositories
-
-<a href="https://github.com/pramadani/IoT_Person_Counter">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=pramadani&repo=IoT_Person_Counter&theme=radical" />
+<a href="https://pramadani.web.id">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+    <img src="header-light.svg" alt="Ararya Pramadani. One small server, four projects: Karali, PinBuilder, Flare Tunnel, and Web Tunnel." width="100%">
+  </picture>
 </a>
 
----
+I build tools that connect devices, chats, and documents. These four are live, and all of them run on one VPS with a single core.
 
-### 📫 Get in Touch
+| Project | What it does | Built with |
+|---|---|---|
+| **[Karali](https://karali.pramadani.web.id)** | A WhatsApp bot and website that turn videos into stickers, GIFs, and voice notes, and edit PDFs | Go, React, PostgreSQL, ffmpeg |
+| **[PinBuilder](https://pinbuilder.pramadani.web.id)** | Markdown in, finished PDF and DOCX reports out, in the browser, on the desktop, or in VS Code | Go, React, TypeScript |
+| **[Flare Tunnel](https://flare-tunnel.pramadani.web.id)** | Gives programs at home an address on the internet, without a public IP | Go, Wails, Cloudflare Tunnel |
+| **[Web Tunnel](https://web-tunnel.pramadani.web.id)** | Play together through one address, encrypted from device to device, on a server that anyone can run | Go, Wails, WebSocket |
 
-Feel free to reach out to me on [LinkedIn](https://www.linkedin.com/in/pramadani) or check out my repositories to see what I've been working on.
+### Earlier work
 
-### 🎉 Fun Facts
+- [IoT Person Counter](https://github.com/pramadani/IoT_Person_Counter), made during an internship at BBPPMPV BOE Malang
+- [YOLOv8 with DeepSparse](https://github.com/pramadani/Yolov8_with_Deepsparse), an experiment with lighter detection models
+- [Microdot Note App](https://github.com/pramadani/Microdot_Note_App), a web app served by a Raspberry Pi Pico W
+- [Kubernetes Note App](https://github.com/pramadani/Kubernetes-Note-App), a multi-layer app for a cloud computing course
 
-- I enjoy understanding new things and pushing the boundaries of my knowledge.
-- Always open to collaboration and learning from others.
+### Find me
 
----
-
-Thank you for visiting my GitHub profile! Have a great day! 😊
+[pramadani.web.id](https://pramadani.web.id) · [LinkedIn](https://www.linkedin.com/in/pramadani)
