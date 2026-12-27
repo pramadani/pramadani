@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" role="img" aria-label="Ararya Pramadani. One small server, four projects: Karali, PinBuilder, Flare Tunnel, and Web Tunnel." font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" role="img" aria-label="Ararya Pramadani. One small server, four projects: Karali, Tw Builder, Flare Tunnel, and Web Tunnel." font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
   <rect width="880" height="320" rx="18" fill="#eceff3"/>
   <text x="40" y="138" font-size="62" font-weight="800" letter-spacing="-3" fill="#151a22">Ararya</text>
   <text x="40" y="196" font-size="62" font-weight="800" letter-spacing="-3" fill="#151a22">Pramadani</text>
   <text x="42" y="236" font-size="17" fill="#535c6a">Management trainee at PT Pindad</text>
   <path d="M452 112 H560 a14 14 0 0 0 14 -14 V84 a14 14 0 0 1 14 -14 H640" fill="none" stroke="#17803d" stroke-width="4"/><circle cx="648" cy="70" r="7" fill="#eceff3" stroke="#17803d" stroke-width="4"/><text x="670" y="78" font-size="25" font-weight="700" fill="#151a22">Karali</text>
-  <path d="M452 130 H640" fill="none" stroke="#2456d6" stroke-width="4"/><circle cx="648" cy="130" r="7" fill="#eceff3" stroke="#2456d6" stroke-width="4"/><text x="670" y="138" font-size="25" font-weight="700" fill="#151a22">PinBuilder</text>
+  <path d="M452 130 H640" fill="none" stroke="#2456d6" stroke-width="4"/><circle cx="648" cy="130" r="7" fill="#eceff3" stroke="#2456d6" stroke-width="4"/><text x="670" y="138" font-size="25" font-weight="700" fill="#151a22">Tw Builder</text>
   <path d="M452 150 H516 a14 14 0 0 1 14 14 V176 a14 14 0 0 0 14 14 H640" fill="none" stroke="#c8480c" stroke-width="4"/><circle cx="648" cy="190" r="7" fill="#eceff3" stroke="#c8480c" stroke-width="4"/><text x="670" y="198" font-size="25" font-weight="700" fill="#151a22">Flare Tunnel</text>
   <path d="M452 168 H494 a14 14 0 0 1 14 14 V236 a14 14 0 0 0 14 14 H640" fill="none" stroke="#0b7a72" stroke-width="4"/><circle cx="648" cy="250" r="7" fill="#eceff3" stroke="#0b7a72" stroke-width="4"/><text x="670" y="258" font-size="25" font-weight="700" fill="#151a22">Web Tunnel</text>
   <rect x="376" y="98" width="84" height="84" rx="12" fill="#151a22"/>

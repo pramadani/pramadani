@@ -1,7 +1,7 @@
 <a href="https://pramadani.web.id">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-    <img src="header-light.svg" alt="Ararya Pramadani. One small server, four projects: Karali, PinBuilder, Flare Tunnel, and Web Tunnel." width="100%">
+    <img src="header-light.svg" alt="Ararya Pramadani. One small server, four projects: Karali, Tw Builder, Flare Tunnel, and Web Tunnel." width="100%">
   </picture>
 </a>
 
@@ -10,7 +10,7 @@ I am a management trainee at PT Pindad. In my own time I build tools that connec
 | Project | What it does | Built with |
 |---|---|---|
 | **[Karali](https://karali.pramadani.web.id)** | A WhatsApp bot and website that turn videos into stickers, GIFs, and voice notes, and edit PDFs | Go, React, PostgreSQL, ffmpeg |
-| **[PinBuilder](https://pinbuilder.pramadani.web.id)** | Markdown in, finished PDF and DOCX reports out, in the browser, on the desktop, or in VS Code | Go, React, TypeScript |
+| **[Tw Builder](https://tw-builder.pramadani.web.id)** | Builds the documents for the quarterly exams at PT Pindad: write in Markdown, get a finished PDF and DOCX | Go, React, TypeScript |
 | **[Flare Tunnel](https://flare-tunnel.pramadani.web.id)** | Gives programs at home an address on the internet, without a public IP | Go, Wails, Cloudflare Tunnel |
 | **[Web Tunnel](https://web-tunnel.pramadani.web.id)** | Play together through one address, encrypted from device to device, on a server that anyone can run | Go, Wails, WebSocket |
 
