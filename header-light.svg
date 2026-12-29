@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" role="img" aria-label="Ararya Pramadani. One small server, four projects: Karali, Tw Builder, Flare Tunnel, and Web Tunnel." font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" role="img" aria-label="Ararya Pramadani. One small server, five projects: Karali, Tw Builder, Flare Tunnel, Web Tunnel, and One Port." font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
   <rect width="880" height="320" rx="18" fill="#eceff3"/>
   <text x="40" y="138" font-size="62" font-weight="800" letter-spacing="-3" fill="#151a22">Ararya</text>
   <text x="40" y="196" font-size="62" font-weight="800" letter-spacing="-3" fill="#151a22">Pramadani</text>
   <text x="42" y="236" font-size="17" fill="#535c6a">Management trainee at PT Pindad</text>
-  <path d="M452 112 H560 a14 14 0 0 0 14 -14 V84 a14 14 0 0 1 14 -14 H640" fill="none" stroke="#17803d" stroke-width="4"/><circle cx="648" cy="70" r="7" fill="#eceff3" stroke="#17803d" stroke-width="4"/><text x="670" y="78" font-size="25" font-weight="700" fill="#151a22">Karali</text>
-  <path d="M452 130 H640" fill="none" stroke="#2456d6" stroke-width="4"/><circle cx="648" cy="130" r="7" fill="#eceff3" stroke="#2456d6" stroke-width="4"/><text x="670" y="138" font-size="25" font-weight="700" fill="#151a22">Tw Builder</text>
-  <path d="M452 150 H516 a14 14 0 0 1 14 14 V176 a14 14 0 0 0 14 14 H640" fill="none" stroke="#c8480c" stroke-width="4"/><circle cx="648" cy="190" r="7" fill="#eceff3" stroke="#c8480c" stroke-width="4"/><text x="670" y="198" font-size="25" font-weight="700" fill="#151a22">Flare Tunnel</text>
-  <path d="M452 168 H494 a14 14 0 0 1 14 14 V236 a14 14 0 0 0 14 14 H640" fill="none" stroke="#0b7a72" stroke-width="4"/><circle cx="648" cy="250" r="7" fill="#eceff3" stroke="#0b7a72" stroke-width="4"/><text x="670" y="258" font-size="25" font-weight="700" fill="#151a22">Web Tunnel</text>
-  <rect x="376" y="98" width="84" height="84" rx="12" fill="#151a22"/>
-  <text x="418" y="137" font-size="17" font-weight="700" text-anchor="middle" fill="#eceff3">1 VPS</text>
-  <text x="418" y="158" font-size="12" text-anchor="middle" fill="#eceff3" opacity=".8">2 GB RAM</text>
+  <path d="M452 128 H544 a14 14 0 0 0 14 -14 V72 a14 14 0 0 1 14 -14 H640" fill="none" stroke="#17803d" stroke-width="4"/><circle cx="648" cy="58" r="7" fill="#eceff3" stroke="#17803d" stroke-width="4"/><text x="670" y="66" font-size="24" font-weight="700" fill="#151a22">Karali</text>
+  <path d="M452 144 H568 a14 14 0 0 0 14 -14 V123 a14 14 0 0 1 14 -14 H640" fill="none" stroke="#2456d6" stroke-width="4"/><circle cx="648" cy="109" r="7" fill="#eceff3" stroke="#2456d6" stroke-width="4"/><text x="670" y="117" font-size="24" font-weight="700" fill="#151a22">Tw Builder</text>
+  <path d="M452 160 H640" fill="none" stroke="#c8480c" stroke-width="4"/><circle cx="648" cy="160" r="7" fill="#eceff3" stroke="#c8480c" stroke-width="4"/><text x="670" y="168" font-size="24" font-weight="700" fill="#151a22">Flare Tunnel</text>
+  <path d="M452 176 H520 a14 14 0 0 1 14 14 V197 a14 14 0 0 0 14 14 H640" fill="none" stroke="#0b7a72" stroke-width="4"/><circle cx="648" cy="211" r="7" fill="#eceff3" stroke="#0b7a72" stroke-width="4"/><text x="670" y="219" font-size="24" font-weight="700" fill="#151a22">Web Tunnel</text>
+  <path d="M452 192 H496 a14 14 0 0 1 14 14 V248 a14 14 0 0 0 14 14 H640" fill="none" stroke="#7c3aed" stroke-width="4"/><circle cx="648" cy="262" r="7" fill="#eceff3" stroke="#7c3aed" stroke-width="4"/><text x="670" y="270" font-size="24" font-weight="700" fill="#151a22">One Port</text>
+  <rect x="376" y="118" width="84" height="84" rx="12" fill="#151a22"/>
+  <text x="418" y="157" font-size="17" font-weight="700" text-anchor="middle" fill="#eceff3">1 VPS</text>
+  <text x="418" y="178" font-size="12" text-anchor="middle" fill="#eceff3" opacity=".8">2 GB RAM</text>
 </svg>
