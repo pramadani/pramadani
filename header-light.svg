@@ -1,14 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" role="img" aria-label="Ararya Pramadani. One small server, five projects: Karali, Tw Builder, Flare Tunnel, Web Tunnel, and One Port." font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
-  <rect width="880" height="320" rx="18" fill="#eceff3"/>
-  <text x="40" y="138" font-size="62" font-weight="800" letter-spacing="-3" fill="#151a22">Ararya</text>
-  <text x="40" y="196" font-size="62" font-weight="800" letter-spacing="-3" fill="#151a22">Pramadani</text>
-  <text x="42" y="236" font-size="17" fill="#535c6a">Management trainee at PT Pindad</text>
-  <path d="M452 128 H544 a14 14 0 0 0 14 -14 V72 a14 14 0 0 1 14 -14 H640" fill="none" stroke="#17803d" stroke-width="4"/><circle cx="648" cy="58" r="7" fill="#eceff3" stroke="#17803d" stroke-width="4"/><text x="670" y="66" font-size="24" font-weight="700" fill="#151a22">Karali</text>
-  <path d="M452 144 H568 a14 14 0 0 0 14 -14 V123 a14 14 0 0 1 14 -14 H640" fill="none" stroke="#2456d6" stroke-width="4"/><circle cx="648" cy="109" r="7" fill="#eceff3" stroke="#2456d6" stroke-width="4"/><text x="670" y="117" font-size="24" font-weight="700" fill="#151a22">Tw Builder</text>
-  <path d="M452 160 H640" fill="none" stroke="#c8480c" stroke-width="4"/><circle cx="648" cy="160" r="7" fill="#eceff3" stroke="#c8480c" stroke-width="4"/><text x="670" y="168" font-size="24" font-weight="700" fill="#151a22">Flare Tunnel</text>
-  <path d="M452 176 H520 a14 14 0 0 1 14 14 V197 a14 14 0 0 0 14 14 H640" fill="none" stroke="#0b7a72" stroke-width="4"/><circle cx="648" cy="211" r="7" fill="#eceff3" stroke="#0b7a72" stroke-width="4"/><text x="670" y="219" font-size="24" font-weight="700" fill="#151a22">Web Tunnel</text>
-  <path d="M452 192 H496 a14 14 0 0 1 14 14 V248 a14 14 0 0 0 14 14 H640" fill="none" stroke="#7c3aed" stroke-width="4"/><circle cx="648" cy="262" r="7" fill="#eceff3" stroke="#7c3aed" stroke-width="4"/><text x="670" y="270" font-size="24" font-weight="700" fill="#151a22">One Port</text>
-  <rect x="376" y="118" width="84" height="84" rx="12" fill="#151a22"/>
-  <text x="418" y="157" font-size="17" font-weight="700" text-anchor="middle" fill="#eceff3">1 VPS</text>
-  <text x="418" y="178" font-size="12" text-anchor="middle" fill="#eceff3" opacity=".8">2 GB RAM</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" role="img" aria-label="Ararya Pramadani. One VPS with five live services: Karali, Tw Builder, Flare Tunnel, Web Tunnel, and One Port." font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+  <defs>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.15" fill="#121720" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <rect width="920" height="340" rx="20" fill="#eef1f5"/>
+  <rect width="920" height="340" rx="20" fill="url(#dots-light)"/>
+  <rect x="0.75" y="0.75" width="918.5" height="338.5" rx="19.25" fill="none" stroke="#121720" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Site badge -->
+  <rect x="44" y="42" width="166" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#121720" stroke-opacity="0.12"/>
+  <circle cx="60" cy="56" r="7" fill="#15803d" fill-opacity="0.2"/>
+  <circle cx="60" cy="56" r="3.8" fill="#15803d"/>
+  <text x="74" y="60.5" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5" font-weight="600" fill="#121720">pramadani.web.id</text>
+
+  <!-- Identity -->
+  <text x="44" y="142" font-size="56" font-weight="800" letter-spacing="-2.5" fill="#121720">Ararya</text>
+  <text x="44" y="196" font-size="56" font-weight="800" letter-spacing="-2.5" fill="#121720">Pramadani</text>
+  <text x="46" y="234" font-size="15.5" font-weight="600" fill="#121720" fill-opacity="0.82">Management Trainee &#183; PT Pindad</text>
+  <text x="46" y="264" font-size="13.5" fill="#525d6e">Building tools that connect devices, chats,</text>
+  <text x="46" y="284" font-size="13.5" fill="#525d6e">and documents on one small server.</text>
+
+  <!-- Symmetric cables from VPS hub to 5 project cards -->
+  <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M498 138 H536 a12 12 0 0 0 12 -12 V66 a12 12 0 0 1 12 -12 H616" stroke="#15803d"/>
+    <path d="M498 154 H558 a12 12 0 0 0 12 -12 V124 a12 12 0 0 1 12 -12 H616" stroke="#2563eb"/>
+    <path d="M498 170 H616" stroke="#d9520e"/>
+    <path d="M498 186 H558 a12 12 0 0 1 12 12 V216 a12 12 0 0 0 12 12 H616" stroke="#0d8278"/>
+    <path d="M498 202 H536 a12 12 0 0 1 12 12 V274 a12 12 0 0 0 12 12 H616" stroke="#7c3aed"/>
+  </g>
+
+  <!-- Central VPS Hub -->
+  <rect x="388" y="114" width="110" height="112" rx="14" fill="#121720"/>
+  <circle cx="422" cy="137" r="7" fill="#4ade80" fill-opacity="0.24"/>
+  <circle cx="422" cy="137" r="3.6" fill="#4ade80"/>
+  <text x="434" y="140.5" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#4ade80">LIVE</text>
+  <text x="443" y="174" font-size="21" font-weight="800" text-anchor="middle" fill="#eef1f5">1 VPS</text>
+  <text x="443" y="196" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" text-anchor="middle" fill="#eef1f5" fill-opacity="0.78">1 core &#183; 2 GB</text>
+  <text x="443" y="212" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" text-anchor="middle" fill="#eef1f5" fill-opacity="0.58">5 services</text>
+
+  <!-- Project Cards -->
+  <g>
+    <!-- 01 Karali -->
+    <rect x="622" y="32" width="256" height="44" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#121720" stroke-opacity="0.12"/>
+    <circle cx="622" cy="54" r="6" fill="#eef1f5" stroke="#15803d" stroke-width="3.5"/>
+    <text x="640" y="58.5" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" fill="#15803d">01</text>
+    <text x="665" y="59.5" font-size="17" font-weight="700" fill="#121720">Karali</text>
+    <text x="864" y="58" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" text-anchor="end" fill="#525d6e">Bot &amp; PDF</text>
+
+    <!-- 02 Tw Builder -->
+    <rect x="622" y="90" width="256" height="44" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#121720" stroke-opacity="0.12"/>
+    <circle cx="622" cy="112" r="6" fill="#eef1f5" stroke="#2563eb" stroke-width="3.5"/>
+    <text x="640" y="116.5" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" fill="#2563eb">02</text>
+    <text x="665" y="117.5" font-size="17" font-weight="700" fill="#121720">Tw Builder</text>
+    <text x="864" y="116" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" text-anchor="end" fill="#525d6e">Docs</text>
+
+    <!-- 03 Flare Tunnel -->
+    <rect x="622" y="148" width="256" height="44" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#121720" stroke-opacity="0.12"/>
+    <circle cx="622" cy="170" r="6" fill="#eef1f5" stroke="#d9520e" stroke-width="3.5"/>
+    <text x="640" y="174.5" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" fill="#d9520e">03</text>
+    <text x="665" y="175.5" font-size="17" font-weight="700" fill="#121720">Flare Tunnel</text>
+    <text x="864" y="174" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" text-anchor="end" fill="#525d6e">Tunnel</text>
+
+    <!-- 04 Web Tunnel -->
+    <rect x="622" y="206" width="256" height="44" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#121720" stroke-opacity="0.12"/>
+    <circle cx="622" cy="228" r="6" fill="#eef1f5" stroke="#0d8278" stroke-width="3.5"/>
+    <text x="640" y="232.5" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" fill="#0d8278">04</text>
+    <text x="665" y="233.5" font-size="17" font-weight="700" fill="#121720">Web Tunnel</text>
+    <text x="864" y="232" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" text-anchor="end" fill="#525d6e">P2P</text>
+
+    <!-- 05 One Port -->
+    <rect x="622" y="264" width="256" height="44" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#121720" stroke-opacity="0.12"/>
+    <circle cx="622" cy="286" r="6" fill="#eef1f5" stroke="#7c3aed" stroke-width="3.5"/>
+    <text x="640" y="290.5" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" fill="#7c3aed">05</text>
+    <text x="665" y="291.5" font-size="17" font-weight="700" fill="#121720">One Port</text>
+    <text x="864" y="290" font-family="'Martian Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" text-anchor="end" fill="#525d6e">TCP Mux</text>
+  </g>
 </svg>
