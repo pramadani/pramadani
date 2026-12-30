@@ -2,7 +2,7 @@
   <a href="https://pramadani.web.id">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-      <img src="header-light.svg" alt="Ararya Pramadani. One VPS with five live services: Karali, Tw Builder, Flare Tunnel, Web Tunnel, and One Port." width="100%">
+      <img src="header-light.svg" alt="Ararya Pramadani. Five projects on one small server: Web Tunnel, Flare Tunnel, One Port, Karali, and Tw Builder." width="640">
     </picture>
   </a>
 </p>
