@@ -1,4 +1,4 @@
-<p align="center">
+<p>
   <a href="https://pramadani.web.id">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
@@ -7,38 +7,42 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://pramadani.web.id"><img src="https://img.shields.io/badge/Website-pramadani.web.id-121720?style=flat-square" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/pramadani"><img src="https://img.shields.io/badge/LinkedIn-pramadani-2563eb?style=flat-square" alt="LinkedIn"></a>
-</p>
+I'm a management trainee at PT Pindad and a Brawijaya University graduate. After work I take networking and software systems apart until I can build my own. These five projects came out of that.
 
-I am a management trainee at **PT Pindad** and a Brawijaya University graduate. Outside work, I enjoy taking apart networking and software systems until I can build my own — the five services below grew out of that habit and all run live on a single **1-core, 2 GB RAM VPS**.
+[pramadani.web.id](https://pramadani.web.id) · [LinkedIn](https://www.linkedin.com/in/pramadani)
 
-### Live on One VPS
+### [Web Tunnel](https://web-tunnel.pramadani.web.id)
 
-| # | Project | What it does | Stack |
-|---|---|---|---|
-| `01` | **[Karali](https://karali.pramadani.web.id)** | WhatsApp bot & web workspace for media and PDFs — convert videos into stickers, GIFs, or voice notes, and merge, split, or compress PDFs | `Go` `React` `PostgreSQL` `ffmpeg` |
-| `02` | **[Tw Builder](https://tw-builder.pramadani.web.id)** | Generates quarterly exam reports for PT Pindad straight from Markdown into print-ready PDF & DOCX — standalone Go engine with no LibreOffice or Chromium; accounts need approval | `Go` `React` `TypeScript` `Bun` `PDF & DOCX` |
-| `03` | **[Flare Tunnel](https://flare-tunnel.pramadani.web.id)** | Exposes local HTTP, TCP, and UDP services to the internet with no public IP or router setup, backed by Cloudflare Tunnel and a built-in relay; sharing needs a domain on Cloudflare | `Go` `Wails` `React` `Cloudflare Tunnel` `Android` |
-| `04` | **[Web Tunnel](https://web-tunnel.pramadani.web.id)** | Peer-to-peer game & port sharing under one address — prioritizes direct LAN / UDP hole punching with automatic relay fallback and Ed25519 TLS 1.3 mTLS | `Go` `Wails` `P2P UDP/KCP` `TLS 1.3 mTLS` `Android` |
-| `05` | **[One Port](https://one-port.pramadani.web.id)** | Serves SSH, HTTPS, HTTP, and plain TCP on a single VPS port, with automatic or uploaded certificates | `Go` `React` `Bun` |
+Play on a friend's game server when neither of you has a public IP. It connects the two devices directly when the network allows it and goes through a relay when it doesn't. Traffic is encrypted between the devices, so the relay can't read it.
 
-### Core Stack
+Go, Wails, KCP, TLS 1.3. Runs on Windows, Linux, and Android.
 
-| Layer | Tools |
-|---|---|
-| **Backend & Systems** | Go, PostgreSQL, SQLite, Cloudflare Tunnel, ACME, KCP/UDP, TLS 1.3 mTLS |
-| **Web & Apps** | Bun, Vite, React, TypeScript, Ant Design, Tailwind CSS, Wails (Linux · Windows), Android |
-| **Infrastructure** | Docker Compose, Woodpecker CI, Nginx |
+### [Flare Tunnel](https://flare-tunnel.pramadani.web.id)
 
-### Earlier Work
+Open a website, database, or SSH server on your own machine to the internet without touching the router. Websites open in any browser. Everything else opens in the client app with a connection code. Sharing needs a domain on Cloudflare.
 
-Projects from Brawijaya University and my internship at **BBPPMPV BOE Malang**:
+Go, Wails, React, Cloudflare Tunnel. Runs on Windows, Linux, and Android.
 
-| Repository | Summary |
-|---|---|
-| **[IoT Person Counter](https://github.com/pramadani/IoT_Person_Counter)** | Camera-based people counting system built during internship (2024) |
-| **[YOLOv8 with DeepSparse](https://github.com/pramadani/Yolov8_with_Deepsparse)** | Experiments optimizing object detection inference for CPU efficiency |
-| **[Kubernetes Note App](https://github.com/pramadani/Kubernetes-Note-App)** | Multi-tier note-taking application deployed on Kubernetes for cloud computing coursework |
-| **[Microdot Note App](https://github.com/pramadani/Microdot_Note_App)** | Lightweight web application running directly on a Raspberry Pi Pico W |
+### [One Port](https://one-port.pramadani.web.id)
+
+Some VPS plans give you very few public ports. One Port recognizes SSH, HTTPS, HTTP, and plain TCP on a single port and sends each to the right service. If you move SSH behind it, the installer undoes the change after 120 seconds unless you confirm you can still log in.
+
+Go, React. Runs on Linux or in Docker.
+
+### [Karali](https://karali.pramadani.web.id)
+
+Send a video on WhatsApp and get back a sticker, GIF, or voice note. It also merges, splits, and compresses PDFs. The website does the same things if you'd rather click than type commands.
+
+Go, React, PostgreSQL, ffmpeg.
+
+### [Tw Builder](https://tw-builder.pramadani.web.id)
+
+Write a quarterly exam report for PT Pindad in Markdown and export it as PDF and DOCX. The cover, table of contents, figure numbers, and bibliography are filled in for you. Anyone can look at the site, but using it needs an approved account.
+
+Go, React, TypeScript. The server doesn't need LibreOffice or Chromium.
+
+---
+
+The code for these five is private. Their sites are public, in Indonesian, and share one server with 1 core and 2 GB of RAM.
+
+Older public code: [a camera-based people counter](https://github.com/pramadani/IoT_Person_Counter) from my 2024 internship at BBPPMPV BOE Malang, and [a note app that runs on a Raspberry Pi Pico W](https://github.com/pramadani/Microdot_Note_App).
