@@ -7,15 +7,15 @@
   </a>
 </p>
 
-I'm a management trainee at PT Pindad and a Brawijaya University graduate. After work I take networking and software systems apart until I can build my own. These five projects came out of that.
+I'm a management trainee at PT Pindad and a Brawijaya University graduate. After work I build tools that connect devices, chats, and documents, mostly in Go. I like taking networking and software systems apart until I can build my own.
 
 [pramadani.web.id](https://pramadani.web.id) · [LinkedIn](https://www.linkedin.com/in/pramadani)
 
 ### [Web Tunnel](https://web-tunnel.pramadani.web.id)
 
-Play on a friend's game server when neither of you has a public IP. It connects the two devices directly when the network allows it and goes through a relay when it doesn't. Traffic is encrypted between the devices, so the relay can't read it.
+Play on a friend's game server when neither of you has a public IP. It connects the two devices directly when the network allows it and goes through a relay when it doesn't. Traffic is encrypted between the devices, so the relay can't read it. Sharing needs a relay server, which you can run yourself.
 
-Go, Wails, KCP, TLS 1.3. Runs on Windows, Linux, and Android.
+Go, Wails, React, KCP, TLS 1.3. Runs on Windows, Linux, and Android.
 
 ### [Flare Tunnel](https://flare-tunnel.pramadani.web.id)
 
