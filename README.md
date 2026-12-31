@@ -1,48 +1,45 @@
-<p>
-  <a href="https://pramadani.web.id">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-      <img src="header-light.svg" alt="Ararya Pramadani. Five projects on one small server: Web Tunnel, Flare Tunnel, One Port, Karali, and Tw Builder." width="640">
-    </picture>
-  </a>
+<p align="center">
+  <a href="https://pramadani.web.id"><picture><source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/banner-compact-dark.svg"><source media="(max-width: 1011px)" srcset="assets/banner-compact-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Pramadani. Connecting devices, chats, and documents." width="100%"></picture></a>
 </p>
 
-I'm a management trainee at PT Pindad and a Brawijaya University graduate. After work I build tools that connect devices, chats, and documents, mostly in Go. I like taking networking and software systems apart until I can build my own.
+<p align="center">
+  <a href="https://pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/menu-website-dark.svg"><img src="assets/menu-website-light.svg" alt="Open the Pramadani website"></picture></a>
+  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/menu-projects-dark.svg"><img src="assets/menu-projects-light.svg" alt="Go to Projects on this page"></picture></a>
+  <a href="#open-source"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/menu-open-source-dark.svg"><img src="assets/menu-open-source-light.svg" alt="Go to Open source on this page"></picture></a>
+  <a href="https://www.linkedin.com/in/pramadani"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/menu-linkedin-dark.svg"><img src="assets/menu-linkedin-light.svg" alt="Open the LinkedIn profile of Pramadani"></picture></a>
+</p>
 
-[pramadani.web.id](https://pramadani.web.id) · [LinkedIn](https://www.linkedin.com/in/pramadani)
+I'm a management trainee at PT Pindad. After work I build tools that connect devices, chats, and documents, mostly in Go.
 
-### [Web Tunnel](https://web-tunnel.pramadani.web.id)
+## Projects
 
-Play on a friend's game server when neither of you has a public IP. It connects the two devices directly when the network allows it and goes through a relay when it doesn't. Traffic is encrypted between the devices, so the relay can't read it. Sharing needs a relay server, which you can run yourself.
+<p align="center">
+  <a href="https://karali.pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-karali-dark.svg"><img src="assets/card-karali-light.svg" alt="Karali: send a video on WhatsApp, get a sticker back. Open the Karali site." width="420"></picture></a>
+  <a href="https://tw-builder.pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tw-builder-dark.svg"><img src="assets/card-tw-builder-light.svg" alt="Tw Builder: write in Markdown, get a PDF and DOCX report. Open the Tw Builder site." width="420"></picture></a>
+  <a href="https://flare-tunnel.pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flare-tunnel-dark.svg"><img src="assets/card-flare-tunnel-light.svg" alt="Flare Tunnel: open programs on your home computer from anywhere. Open the Flare Tunnel site." width="420"></picture></a>
+  <a href="https://web-tunnel.pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web-tunnel-dark.svg"><img src="assets/card-web-tunnel-light.svg" alt="Web Tunnel: play with friends without a public IP or any router setup. Open the Web Tunnel site." width="420"></picture></a>
+  <a href="https://one-port.pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-one-port-dark.svg"><img src="assets/card-one-port-light.svg" alt="One Port: one port for every service on your VPS. Open the One Port site." width="420"></picture></a>
+</p>
 
-Go, Wails, React, KCP, TLS 1.3. Runs on Windows, Linux, and Android.
+<details>
+<summary><b>What are they built with?</b></summary>
 
-### [Flare Tunnel](https://flare-tunnel.pramadani.web.id)
+- **Karali:** Go, React, PostgreSQL, ffmpeg, and Ghostscript.
+- **Tw Builder:** Go, React, and TypeScript. The server doesn't need LibreOffice or Chromium.
+- **Flare Tunnel:** Go, Wails, React, and Cloudflare Tunnel. Runs on Windows, Linux, and Android.
+- **Web Tunnel:** Go, Wails, React, KCP, and TLS 1.3. Runs on Windows, Linux, and Android.
+- **One Port:** Go and React. Runs on Linux or in Docker.
 
-Open a website, database, or SSH server on your own machine to the internet without touching the router. Websites open in any browser. Everything else opens in the client app with a connection code. Sharing needs a domain on Cloudflare.
+</details>
 
-Go, Wails, React, Cloudflare Tunnel. Runs on Windows, Linux, and Android.
+The code for these five is private, but anyone can open their sites. Using Tw Builder needs an approved account.
 
-### [One Port](https://one-port.pramadani.web.id)
+## Open source
 
-Some VPS plans give you very few public ports. One Port recognizes SSH, HTTPS, HTTP, and plain TCP on a single port and sends each to the right service. If you move SSH behind it, the installer undoes the change after 120 seconds unless you confirm you can still log in.
+- [**IoT Person Counter**](https://github.com/pramadani/IoT_Person_Counter) counts people on camera, an internship project from 2024. Python, Streamlit, and YOLO.
+- [**Kubernetes Note App**](https://github.com/pramadani/Kubernetes-Note-App) is a note app in three services for a cloud computing course. Flask, PostgreSQL, and nginx.
+- [**Microdot Note App**](https://github.com/pramadani/Microdot_Note_App) is a note app that runs on a Raspberry Pi Pico W. MicroPython and Vue.
 
-Go, React. Runs on Linux or in Docker.
-
-### [Karali](https://karali.pramadani.web.id)
-
-Send a video on WhatsApp and get back a sticker, GIF, or voice note. It also merges, splits, and compresses PDFs. The website does the same things if you'd rather click than type commands.
-
-Go, React, PostgreSQL, ffmpeg.
-
-### [Tw Builder](https://tw-builder.pramadani.web.id)
-
-Write a quarterly exam report for PT Pindad in Markdown and export it as PDF and DOCX. The cover, table of contents, figure numbers, and bibliography are filled in for you. Anyone can look at the site, but using it needs an approved account.
-
-Go, React, TypeScript. The server doesn't need LibreOffice or Chromium.
-
----
-
-The code for these five is private. Their sites are public, in Indonesian, and share one server with 1 core and 2 GB of RAM.
-
-Older public code: [a camera-based people counter](https://github.com/pramadani/IoT_Person_Counter) from my 2024 internship at BBPPMPV BOE Malang, and [a note app that runs on a Raspberry Pi Pico W](https://github.com/pramadani/Microdot_Note_App).
+<p align="center">
+  <a href="https://pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" alt="Gradient waves that link to the Pramadani website" width="100%"></picture></a>
+</p>
