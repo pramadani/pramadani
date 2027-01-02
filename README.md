@@ -19,6 +19,7 @@ I'm a management trainee at PT Pindad. After work I build tools that connect dev
   <a href="https://flare-tunnel.pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flare-tunnel-dark.svg"><img src="assets/card-flare-tunnel-light.svg" alt="Flare Tunnel: open programs on your home computer from anywhere. Open the Flare Tunnel site." width="420"></picture></a>
   <a href="https://web-tunnel.pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web-tunnel-dark.svg"><img src="assets/card-web-tunnel-light.svg" alt="Web Tunnel: play with friends without a public IP or any router setup. Open the Web Tunnel site." width="420"></picture></a>
   <a href="https://one-port.pramadani.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-one-port-dark.svg"><img src="assets/card-one-port-light.svg" alt="One Port: one port for every service on your VPS. Open the One Port site." width="420"></picture></a>
+  <a href="https://pramadani.web.id/file-storage/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-file-storage-dark.svg"><img src="assets/card-file-storage-light.svg" alt="File Storage: keep files on a computer of your own. Open the File Storage page." width="420"></picture></a>
   <a href="https://pramadani.web.id/duplicate-finder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-duplicate-finder-dark.svg"><img src="assets/card-duplicate-finder-light.svg" alt="Duplicate Finder: find copies, even in another format or quality. Open the Duplicate Finder page." width="420"></picture></a>
   <a href="https://pramadani.web.id/compress/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-compress-dark.svg"><img src="assets/card-compress-light.svg" alt="Compress: make files smaller, with every result checked. Open the Compress page." width="420"></picture></a>
   <a href="https://pramadani.web.id/app-storage/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-app-storage-dark.svg"><img src="assets/card-app-storage-light.svg" alt="App Storage: keeps my releases and Docker images. Open the App Storage page." width="420"></picture></a>
@@ -32,13 +33,14 @@ I'm a management trainee at PT Pindad. After work I build tools that connect dev
 - **Flare Tunnel:** Go, Wails, React, and Cloudflare Tunnel. Runs on Windows, Linux, and Android.
 - **Web Tunnel:** Go, Wails, React, KCP, and TLS 1.3. Runs on Windows, Linux, and Android.
 - **One Port:** Go and React. Runs on Linux or in Docker.
+- **File Storage:** Go, Wails, React, and SQLite. Runs on Windows and Linux, and the client also on Android.
 - **Duplicate Finder:** Go, Wails, and React, with FFmpeg and PyMuPDF if you install them. Runs on Windows.
 - **Compress:** Go, Wails, React, and libwebp, with FFmpeg and PyMuPDF if you install them. Runs on Windows.
 - **App Storage:** Go and SQLite. Runs in Docker.
 
 </details>
 
-The code for these eight is private, but anyone can open their sites. Using Tw Builder needs an approved account.
+The code for these nine is private, but anyone can open their sites. Using Tw Builder needs an approved account.
 
 ## How a change goes live
 

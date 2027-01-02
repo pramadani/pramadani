@@ -41,6 +41,11 @@ var projects = []project{
 			`<circle cx="23" cy="8.5" r="2.25"/><circle cx="24.5" cy="16" r="2.25"/><circle cx="23" cy="23.5" r="2.25"/></g>`, scenePort,
 	},
 	{
+		"file-storage", "File Storage", "#16a34a", "#15803d", "#4ade80", []string{"Keep files on a computer", "of your own."},
+		`<path fill="#fff" d="M6 10.5A2.5 2.5 0 0 1 8.5 8h4.3a2 2 0 0 1 1.5.7L16 10.6h7.5A2.5 2.5 0 0 1 26 13.1v1.4H6z"/>` +
+			`<path fill="#fff" d="M6 16.5h20v5.5a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 6 22z"/><circle cx="22" cy="20.5" r="1.5" fill="#16a34a"/>`, sceneFiles,
+	},
+	{
 		"duplicate-finder", "Duplicate Finder", "#be185d", "#be185d", "#f472b6", []string{"Find copies, even in another", "format or quality."},
 		`<path ` + line + ` d="M8.5 20.5a2 2 0 0 1-2-2v-10a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2"/>` +
 			`<rect x="11.5" y="11.5" width="14" height="14" rx="2.5" fill="#fff"/>`, sceneDuplicate,
@@ -273,9 +278,26 @@ func sign(x, y int, color, stage, d string) string {
 
 const tick, tickColor = "M-6 0l5 5 8-9", "#16a34a"
 
-func sceneDuplicate(c colors) (body, motion string) {
-	photo := c.put(`<rect x="-62" y="-46" width="124" height="92" rx="9" fill="{brand}"/><circle cx="28" cy="-18" r="10" fill="#fde68a"/>` +
+// photo is a landscape around 0,0, 124 by 92.
+func photo(c colors) string {
+	return c.put(`<rect x="-62" y="-46" width="124" height="92" rx="9" fill="{brand}"/><circle cx="28" cy="-18" r="10" fill="#fde68a"/>` +
 		`<path d="M-62 30L-26-10-2 16 16-2 62 34V37a9 9 0 0 1-9 9H-53a9 9 0 0 1-9-9z" fill="#fff" opacity=".85"/>`)
+}
+
+// sceneFiles sends a photo from a phone into a folder at home.
+func sceneFiles(c colors) (body, motion string) {
+	body = c.put(`<rect x="62" y="14" width="72" height="140" rx="13" fill="{window}" stroke="{soft}" stroke-width="4"/>`+
+		`<path d="M90 142h16" stroke="{soft}" stroke-width="4" stroke-linecap="round"/><g transform="translate(98 76) scale(.42)">{photo}</g>`+
+		`<path d="M158 76h60" stroke="{soft}" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 12"/>`+
+		`<path d="M242 50a10 10 0 0 1 10-10h34a10 10 0 0 1 8 4l7 9h71a10 10 0 0 1 10 10v77a10 10 0 0 1-10 10H252a10 10 0 0 1-10-10z" fill="{brand}"/>`+
+		`<g class="send"><g transform="translate(312 78) scale(.42)">{photo}</g></g>`+
+		`<path d="M242 108h140v32a10 10 0 0 1-10 10H252a10 10 0 0 1-10-10z" fill="{accent}"/>`, "photo", photo(colors{"brand": "#0e7490"})) +
+		sign(378, 44, tickColor, c["stage"], tick)
+	return body, appear("sign", 64, 5, 9, "scale(.8)") + send
+}
+
+func sceneDuplicate(c colors) (body, motion string) {
+	photo := photo(c)
 	body = `<g transform="translate(112 74)">` + photo + "</g>" +
 		medium.text("beach.jpg", 16, 112, 145, c["ink"], middle, 0) +
 		c.put(`<path d="M193 66h22M193 80h22" stroke="{accent}" stroke-width="5" stroke-linecap="round"/>`) +
@@ -310,6 +332,11 @@ func sceneCompress(c colors) (body, motion string) {
 	return body, motion + appear("sign", 67, 5, 9, "scale(.8)")
 }
 
+// send moves a part from the left side to the right one.
+const send = "@keyframes send{0%,30%{opacity:1;transform:none}34%{opacity:0;transform:none}34.01%{opacity:0;transform:translateX(-214px)}" +
+	"38%,40%{opacity:1;transform:translateX(-214px);animation-timing-function:" + easeInOut +
+	"}62%,to{opacity:1;transform:none}}.send{animation:send 9s linear infinite}"
+
 // layer is one of an image, seen from above.
 func layer(x, y, width float64, color, edge string) string {
 	down := width * 15 / 52
@@ -328,7 +355,5 @@ func sceneStorage(c colors) (body, motion string) {
 		`<g class="send">` + layer(312, 64, 52, c["brand"], c["accent"]) + "</g>" +
 		sign(366, 40, tickColor, c["stage"], tick)
 	return body, appear("sign", 64, 5, 9, "scale(.8)") +
-		"@keyframes send{0%,30%{opacity:1;transform:none}34%{opacity:0;transform:none}34.01%{opacity:0;transform:translateX(-214px)}" +
-		"38%,40%{opacity:1;transform:translateX(-214px);animation-timing-function:" + easeInOut +
-		"}62%,to{opacity:1;transform:none}}.send{animation:send 9s linear infinite}"
+		send
 }
