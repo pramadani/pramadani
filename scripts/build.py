@@ -237,7 +237,19 @@ LOGOS = {
     '<circle cx="24" cy="22" r="3"/><circle cx="16" cy="22" r="1.5"/></g>',
     "one-port": f'<path {LINE} d="M11 16h12M16 16l6-6.5M16 16l6 6.5"/><g fill="#fff"><circle cx="8.5" cy="16" r="3"/>'
     '<circle cx="23" cy="8.5" r="2.25"/><circle cx="24.5" cy="16" r="2.25"/><circle cx="23" cy="23.5" r="2.25"/></g>',
+    "duplicate-finder": f'<path {LINE} d="M8.5 20.5a2 2 0 0 1-2-2v-10a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2"/>'
+    '<rect x="11.5" y="11.5" width="14" height="14" rx="2.5" fill="#fff"/>',
+    "compress": f'<path {LINE} d="M11 6l5 5 5-5M7 16h18M11 26l5-5 5 5"/>',
+    "app-storage": '<path fill="#fff" d="M16 6l10 5-10 5-10-5z"/><path fill="none" stroke="#fff" stroke-width="2.5" '
+    'stroke-linecap="round" stroke-linejoin="round" d="M7 16.5l9 4.5 9-4.5M7 21.5l9 4.5 9-4.5"/>',
 }
+
+
+def logo(project, x, y, size, brand):
+    return (
+        f'<svg x="{num(x)}" y="{num(y)}" width="{size}" height="{size}" viewBox="0 0 32 32">'
+        f'<rect width="32" height="32" rx="8" fill="{brand}"/>{LOGOS[project]}</svg>'
+    )
 
 
 def appear(name, start, seconds, hidden, length=5):
@@ -432,6 +444,95 @@ def scene_port(c):
     return body, motion
 
 
+def photo(brand):
+    return (
+        f'<rect x="-62" y="-46" width="124" height="92" rx="9" fill="{brand}"/><circle cx="28" cy="-18" r="10" fill="#fde68a"/>'
+        '<path d="M-62 30L-26-10-2 16 16-2 62 34V37a9 9 0 0 1-9 9H-53a9 9 0 0 1-9-9z" fill="#fff" opacity=".85"/>'
+    )
+
+
+def sign(x, y, color, stage, d):
+    return (
+        f'<g transform="translate({x} {y})"><g class="sign"><circle r="15" fill="{color}" stroke="{stage}" stroke-width="4"/>'
+        f'<path d="{d}" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g></g>'
+    )
+
+
+def scene_duplicate(c):
+    seconds = 9
+    body = (
+        f'<g transform="translate(112 74)">{photo(c["brand"])}</g>'
+        + MEDIUM.text("beach.jpg", 16, 112, 145, c["ink"], "middle")
+        + f'<path d="M193 66h22M193 80h22" stroke="{c["accent"]}" stroke-width="5" stroke-linecap="round"/>'
+        f'<g class="copy" opacity=".4" transform="translate(300 74) scale(.82)">{photo(c["brand"])}</g>'
+        + MEDIUM.text("beach (2).webp", 16, 300, 145, c["ink"], "middle")
+        + sign(168, 32, "#16a34a", c["stage"], "M-6 0l5 5 8-9")
+        + sign(349, 38, c["brand"], c["stage"], "M-5.5 0h11")
+        + f'<path class="scan" d="M40 16v114" stroke="{c["accent"]}" stroke-width="4" stroke-linecap="round" opacity="0"/>'
+    )
+    motion = (
+        appear("sign", 66, seconds, "scale(.8)")
+        + "@keyframes copy{0%,30%,66%,to{opacity:.4}34%,62%{opacity:1}}"
+        + f".copy{{animation:copy {seconds}s linear infinite}}"
+        + "@keyframes scan{0%,34%{opacity:0;transform:none}37%{opacity:1;transform:none;"
+        + f"animation-timing-function:{EASE_IN_OUT}}}62%{{opacity:1;transform:translateX(330px)}}"
+        + "65%,to{opacity:0;transform:translateX(330px)}}"
+        + f".scan{{animation:scan {seconds}s linear infinite}}"
+    )
+    return body, motion
+
+
+def scene_compress(c):
+    seconds = 9
+    body = motion = ""
+    for i, (name, share) in enumerate((("photo.jpg", 0.3), ("film.mov", 0.44), ("report.pdf", 0.62))):
+        y = 40 + i * 44
+        label = SEMIBOLD.place(name, 19)[1]
+        body += (
+            SEMIBOLD.text(name, 19, 118 - label, y + 6.5, c["ink"])
+            + f'<rect x="134" y="{y - 12}" width="214" height="24" rx="7" fill="{c["window"]}" stroke="{c["edge"]}" stroke-width="1.5"/>'
+            f'<rect class="size{i}" x="134" y="{y - 12}" width="{num(214 * share)}" height="24" rx="7" fill="{c["fill"]}"/>'
+            f'<path class="sign" d="M364 {y}l5 5 9-10" fill="none" stroke="{c["good"]}" stroke-width="3.4" '
+            'stroke-linecap="round" stroke-linejoin="round"/>'
+        )
+        full, start = f"scaleX({1 / share:.3f})", 42 + i * 3
+        motion += (
+            f"@keyframes size{i}{{0%,30%{{opacity:1;transform:none}}34%{{opacity:0;transform:none}}"
+            f"34.01%{{opacity:0;transform:{full}}}38%,{start}%{{opacity:1;transform:{full};animation-timing-function:{EASE_IN_OUT}}}"
+            f"{start + 18}%,to{{opacity:1;transform:none}}}}"
+            f".size{i}{{transform-box:fill-box;transform-origin:left;animation:size{i} {seconds}s linear infinite}}"
+        )
+    return body, motion + appear("sign", 67, seconds, "scale(.8)")
+
+
+def layer(x, y, color, edge, width=52):
+    down = width * 15 / 52
+    return (
+        f'<path d="M{num(x)} {num(y - down)}l{width} {num(down)}-{width} {num(down)}-{width}-{num(down)}z" fill="{color}" '
+        f'stroke="{edge}" stroke-width="3" stroke-linejoin="round"/>'
+    )
+
+
+def scene_storage(c):
+    seconds = 9
+    old = "".join(layer(x, y, c["soft"], c["stage"]) for x in (98, 312) for y in (130, 108, 86))
+    body = (
+        f'{old}<path d="M166 64h80" stroke="{c["soft"]}" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 12"/>'
+        + layer(98, 64, c["brand"], c["accent"])
+        + f'<g class="send">{layer(312, 64, c["brand"], c["accent"])}</g>'
+        + sign(366, 40, "#16a34a", c["stage"], "M-6 0l5 5 8-9")
+    )
+    motion = (
+        appear("sign", 64, seconds, "scale(.8)")
+        + "@keyframes send{0%,30%{opacity:1;transform:none}34%{opacity:0;transform:none}"
+        + "34.01%{opacity:0;transform:translateX(-214px)}"
+        + f"38%,40%{{opacity:1;transform:translateX(-214px);animation-timing-function:{EASE_IN_OUT}}}"
+        + "62%,to{opacity:1;transform:none}}"
+        + f".send{{animation:send {seconds}s linear infinite}}"
+    )
+    return body, motion
+
+
 PROJECTS = {
     # name, color of the logo, accent on light, accent on dark, what it does, the picture
     "karali": ("Karali", "#16a34a", "#15803d", "#4ade80", ("Send a video on WhatsApp,", "get a sticker back."), scene_karali),
@@ -447,6 +548,15 @@ PROJECTS = {
     ),
     "one-port": (
         "One Port", "#7c3aed", "#7c3aed", "#a78bfa", ("One port for every service", "on your VPS."), scene_port,
+    ),
+    "duplicate-finder": (
+        "Duplicate Finder", "#be185d", "#be185d", "#f472b6", ("Find copies, even in another", "format or quality."), scene_duplicate,
+    ),
+    "compress": (
+        "Compress", "#a16207", "#854d0e", "#facc15", ("Make files smaller, with", "every result checked."), scene_compress,
+    ),
+    "app-storage": (
+        "App Storage", "#db2777", "#be185d", "#f472b6", ("Keeps my releases and", "Docker images."), scene_storage,
     ),
 }  # fmt: skip
 
@@ -466,13 +576,15 @@ def card(theme, project):
         "bubble": mix(accent, 0.3, "#1a1a1d") if dark else mix(accent, 0.24, "#ffffff"),
         "ball": "#fbbf24" if dark else "#d97706",
         "pink": "#f472b6" if dark else "#db2777",
+        "good": "#4ade80" if dark else "#15803d",
+        "fill": "#facc15" if dark else "#ca8a04",
         "blue": "#60a5fa" if dark else "#2563eb",
     }
     drawing, motion = scene(c)
     frame = 'x="5" y="5" width="410" height="314" rx="20"'
     body = (
         f'<rect {frame} fill="{c["window"]}"/><path d="M5 57h410v168H5z" fill="{c["stage"]}"/>'
-        f'<svg x="21" y="17" width="28" height="28" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="{brand}"/>{LOGOS[project]}</svg>'
+        + logo(project, 21, 17, 28, brand)
         + EXTRABOLD.text(name, 22, 60, 38.7, ink, tracking=-0.02)
         + f'<path d="M331 31h11M356 25.5h11v11h-11zM381 25.5l11 11m0-11l-11 11" fill="none" stroke="{c["soft"]}" '
         'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -482,6 +594,130 @@ def card(theme, project):
         f'<rect {frame} fill="none" stroke="{c["edge"]}" stroke-width="1.5"/>'
     )
     return svg(420, 324, body, motion)
+
+
+# How a change goes live
+
+WIDE = {
+    "size": (846, 416),
+    "push": (2, 98, 118, 72),
+    "build": (152, 2, 244, 264),
+    "store": (428, 52, 160, 164),
+    "run": (620, 2, 224, 264),
+    "tunnel": (428, 308, 176, 68),
+    "port": (668, 308, 176, 68),
+    "visitors": (152, 308, 244, 68),
+    "ways": (  # each with the second at which something goes along
+        ("M120 134H152", 0.5), ("M396 134H428", 4.6), ("M588 134H620", 6.2), ("M690 266C690 292 516 282 516 308", 8),
+        ("M756 266V308", 8), ("M428 342H396", 9.4), ("M756 376C756 400 756 400 730 400H300C274 400 274 400 274 376", 9.4),
+    ),
+}  # fmt: skip
+TALL = {
+    "size": (340, 1044),
+    "push": (2, 2, 336, 68),
+    "build": (2, 106, 336, 272),
+    "store": (2, 414, 336, 126),
+    "run": (2, 576, 336, 256),
+    "tunnel": (2, 868, 162, 68),
+    "port": (176, 868, 162, 68),
+    "visitors": (2, 972, 336, 68),
+    "ways": (
+        ("M170 70V106", 0.5), ("M170 378V414", 4.6), ("M170 540V576", 6.2), ("M83 832V868", 8),
+        ("M257 832V868", 8), ("M83 936V972", 9.4), ("M257 936V972", 9.4),
+    ),
+}  # fmt: skip
+JOBS = (("Tests", 0.62), ("Linux", 0.5), ("Windows", 0.78), ("Android", 1), ("Docker images", 0.7))
+ON_SERVER = ("karali", "tw-builder", "flare-tunnel", "web-tunnel", "one-port", "app-storage")
+
+
+def pipeline(theme, compact):
+    """From a push to the visitors. Lights up box after box, and is complete without that."""
+    place, dark, seconds = TALL if compact else WIDE, theme == "dark", 12
+    ink, soft = THEMES[theme]["ink"], "#a9a9b8" if dark else "#5d5d6b"
+    back, edge = ("#18181d", "#34343d") if dark else ("#ffffff", "#d5d5e0")
+    green, pink, blue, orange, violet = (
+        ("#4ade80", "#f472b6", "#60a5fa", "#fb923c", "#a78bfa") if dark
+        else ("#15803d", "#be185d", "#2563eb", "#c2410c", "#7c3aed")
+    )  # fmt: skip
+    body, shapes = "", {}
+
+    def write(face, text, size, x, y, fill, anchor="start", tracking=0.0):
+        """The same letter is drawn once and used many times, which keeps the file small."""
+        placed, width = face.place(text, size, tracking)
+        x -= width / 2 if anchor == "middle" else 0
+        letters = ""
+        for glyph, dx in placed:
+            if d := face.outline(glyph, size):
+                letters += f'<use href="#{shapes.setdefault(d, f"g{len(shapes)}")}" x="{num(x + dx)}"/>'
+        return f'<g fill="{fill}" transform="translate(0 {num(y)})">{letters}</g>'
+
+    motion = (
+        "@keyframes lit{0%,17%,to{opacity:0}3%,11%{opacity:1}}"
+        "@keyframes go{0%{opacity:1;stroke-dashoffset:.3}8%{opacity:1;stroke-dashoffset:-1}8.01%,to{opacity:0;stroke-dashoffset:-1}}"
+    )
+    for i, (d, second) in enumerate(place["ways"]):
+        body += (
+            f'<path d="{d}" fill="none" stroke="{soft}" stroke-width="3" stroke-linecap="round" stroke-dasharray="0 8" marker-end="url(#to)"/>'
+            f'<path class="go{i}" d="{d}" pathLength="1" fill="none" stroke="{ink}" stroke-width="4" stroke-linecap="round" '
+            'stroke-dasharray=".3 2" stroke-dashoffset=".3" opacity="0"/>'
+        )
+        motion += f".go{i}{{animation:go {seconds}s linear {second}s infinite}}"
+
+    def box(key, color, title, note, second, inside=""):
+        nonlocal body, motion
+        x, y, w, h = place[key]
+        body += (
+            f'<g transform="translate({x} {y})"><rect width="{w}" height="{h}" rx="16" fill="{back}" stroke="{edge}" stroke-width="1.5"/>'
+            f'<rect class="lit {key}" width="{w}" height="{h}" rx="16" fill="none" stroke="{color}" stroke-width="2.5" opacity="0"/>'
+            + write(EXTRABOLD, title, 18, 16, 30, color, tracking=-0.01)
+            + write(MEDIUM, note, 14.5, 16, 52, soft)
+            + inside + "</g>"
+        )  # fmt: skip
+        motion += f".{key}{{animation:lit {seconds}s ease-in-out {second}s infinite}}"
+
+    box("push", ink, "GitHub", "Push to main", 0)
+    jobs, start = "", 142
+    full = place["build"][2] - start - 16
+    for i, (name, part) in enumerate(JOBS):
+        y = 84 + i * (40 if compact else 39)
+        jobs += write(SEMIBOLD, name, 15.5, 16, y + 5.5, ink)
+        jobs += f'<rect x="{start}" y="{y - 6}" width="{full}" height="12" rx="6" fill="{edge}"/>'
+        jobs += f'<rect class="job{i}" x="{start}" y="{y - 6}" width="{full}" height="12" rx="6" fill="{green}"/>'
+        end = 15 + part * 20
+        motion += (
+            f"@keyframes job{i}{{0%,3%{{opacity:1;transform:none}}6%{{opacity:0;transform:none}}6.01%{{opacity:0;transform:scaleX(0)}}"
+            f"13%{{opacity:1;transform:scaleX(0);animation-timing-function:{EASE_IN_OUT}}}{num(end)}%,to{{opacity:1;transform:none}}}}"
+            f".job{i}{{transform-box:fill-box;transform-origin:left;animation:job{i} {seconds}s linear infinite}}"
+        )
+    box("build", green, "My PC", "Woodpecker, one build image", 1.3, jobs)
+    x, top = (276, 46) if compact else (80, 88)
+    layers = "".join(layer(x, top + down, "#85859a" if down else pink, back, 42) for down in (30, 15, 0))
+    if compact:
+        layers += write(MEDIUM, "Only layers that changed are sent", 14.5, 16, 104, soft)
+    else:
+        layers += write(MEDIUM, "Only new layers", 14.5, 80, 148, soft, "middle")
+    box("store", pink, "App Storage", "Releases and images" if compact else "Releases, images", 5.4, layers)
+    _, _, w, h = place["run"]
+    apps, size = "", 48
+    for i, project in enumerate(ON_SERVER):
+        step = size + (w - 2 * 20 - 3 * size) / 2
+        apps += logo(project, 20 + i % 3 * step, 72 + i // 3 * 62, size, PROJECTS[project][1])
+    for i, text in enumerate(("Docker Compose, healthy", "Set up by Ansible")):
+        y = h - 46 + i * 25
+        apps += (
+            f'<path d="M18 {y}l4.5 4.5 8-9" fill="none" stroke="{green}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+            + write(MEDIUM, text, 14.5, 39, y + 5, soft)
+        )
+    box("run", blue, "VPS", "1 core, 2 GB of RAM", 7, apps)
+    box("tunnel", orange, "Flare Tunnel", "Cloudflare Tunnel", 8.7)
+    box("port", violet, "One Port", "SSH, HTTPS, more", 8.7)
+    box("visitors", ink, "Visitors", "Websites, apps, downloads", 10)
+    defs = (
+        '<marker id="to" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" '
+        f'orient="auto"><path d="M2 1l5 4-5 4" fill="none" stroke="{soft}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>'
+    )
+    defs += "".join(f'<path id="{key}" d="{d}"/>' for d, key in shapes.items())
+    return svg(*place["size"], body, motion, defs)
 
 
 # Footer
@@ -523,6 +759,8 @@ def main():
             files[f"menu-{key}-{theme}"] = pill(theme, label, icon, main=key == "website")
         for project in PROJECTS:
             files[f"card-{project}-{theme}"] = card(theme, project)
+        files[f"pipeline-{theme}"] = pipeline(theme, compact=False)
+        files[f"pipeline-compact-{theme}"] = pipeline(theme, compact=True)
         files[f"footer-{theme}"] = footer(theme)
     ASSETS.mkdir(exist_ok=True)
     for name, content in files.items():
